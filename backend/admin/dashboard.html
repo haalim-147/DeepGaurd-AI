@@ -139,8 +139,8 @@
 
                 <div>
                     <p>Total Users</p>
-                    <h2>—</h2>
-                    <span>Database data pending</span>
+                    <h2 id="totalUsers">—</h2>
+                    <span id="totalUsersNote">Database data pending</span>
                 </div>
 
             </div>
@@ -155,8 +155,8 @@
 
                 <div>
                     <p>Total Analyses</p>
-                    <h2>—</h2>
-                    <span>Database data pending</span>
+                    <h2 id="totalAnalyses">—</h2>
+                    <span id="totalAnalysesNote">Database data pending</span>
                 </div>
 
             </div>
@@ -171,8 +171,8 @@
 
                 <div>
                     <p>Real / Authentic</p>
-                    <h2>—</h2>
-                    <span>Database data pending</span>
+                    <h2 id="realCount">—</h2>
+                    <span id="realCountNote">Database data pending</span>
                 </div>
 
             </div>
@@ -187,8 +187,8 @@
 
                 <div>
                     <p>Fake / Manipulated</p>
-                    <h2>—</h2>
-                    <span>Database data pending</span>
+                    <h2 id="fakeCount">—</h2>
+                    <span id="fakeCountNote">Database data pending</span>
                 </div>
 
             </div>
@@ -262,7 +262,7 @@
                     <div class="donut-chart">
 
                         <div class="donut-inner">
-                            <strong>—</strong>
+                            <strong id="donutTotal">—</strong>
                             <small>Analyses</small>
                         </div>
 
@@ -274,19 +274,19 @@
                         <div class="legend-item">
                             <span class="legend-dot image-dot"></span>
                             Image
-                            <strong>—</strong>
+                            <strong id="imageCount">—</strong>
                         </div>
 
                         <div class="legend-item">
                             <span class="legend-dot video-dot"></span>
                             Video
-                            <strong>—</strong>
+                            <strong id="videoCount">—</strong>
                         </div>
 
                         <div class="legend-item">
                             <span class="legend-dot audio-dot"></span>
                             Audio
-                            <strong>—</strong>
+                            <strong id="audioCount">—</strong>
                         </div>
 
                     </div>
@@ -332,7 +332,7 @@
                     </thead>
 
 
-                    <tbody>
+                    <tbody id="recentAnalysesBody">
 
                         <tr>
 
@@ -385,7 +385,7 @@
                     </thead>
 
 
-                    <tbody>
+                    <tbody id="recentUsersBody">
 
                         <tr>
 
@@ -412,6 +412,9 @@
         </footer>
 
     </main>
+
+    <!-- Dashboard JS: fetches live data from the backend -->
+    <script src="dashboard.js"></script>
 
 </body>
 </html>

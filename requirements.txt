@@ -21,3 +21,10 @@ typing_extensions==4.15.0
 tzdata==2026.2
 urllib3==2.6.3
 Werkzeug==3.1.9
+fastapi==0.118.0
+uvicorn==0.38.0
+python-dotenv==1.1.1
+bcrypt==4.3.0
+transformers==4.57.1
+torch==2.9.1
+accelerate==1.11.0
